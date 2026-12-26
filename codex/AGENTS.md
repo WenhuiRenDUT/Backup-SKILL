@@ -1,3 +1,5 @@
-# GitHub 修改流程
+# GitHub workflow
 
-在任何 GitHub 仓库中执行修改（含文档、配置、小修、回退）之前，以及用户要求转正式 PR 或告知已合并时，先读取并执行 ~/.codex/skills/codex-draft-pr/SKILL.md。即使技能列表未显示也直接读取。默认将用户要求的仓库修改提交并推送到对应仓库的任务分支，创建或更新 Draft PR。用户明确要求仅本地、禁止推送或另有流程时遵循当次指示。只读咨询不触发写操作。仅用户在 GitHub 合并。
+Read and follow `~/.codex/skills/codex-draft-pr/SKILL.md` before modifying any GitHub repository, marking a PR ready for review, or syncing after a merge. Read the file directly even if the skill is missing from the skill list.
+
+By default, commit and push requested changes on a task branch and create or update a draft PR. This includes documentation, configuration, minor fixes, and reverts. Honor explicit requests for local-only work, no pushes, or a different workflow. Keep read-only requests read-only. Leave merging to the user on GitHub.
